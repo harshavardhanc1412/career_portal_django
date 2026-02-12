@@ -1,0 +1,24 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.job-card {
+    transition: 0.3s ease-in-out;
+}
+
+.job-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+}
+
+h1, h2, h4, h5 {
+    font-weight: 600;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+button {
+    border-radius: 8px !important;
+}
